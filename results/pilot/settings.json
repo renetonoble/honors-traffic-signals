@@ -1,0 +1,16 @@
+{
+  "horizon": 600,
+  "train_episodes": 18,
+  "test_seeds": [
+    1000,
+    1001
+  ],
+  "alpha": 0.2,
+  "gamma": 0.95,
+  "decision_interval_s": 5,
+  "min_green_s": 10,
+  "max_green_decision_threshold_s": 60,
+  "yellow_s": 3,
+  "all_red_s": 1,
+  "q_state_action_entries": 67
+}

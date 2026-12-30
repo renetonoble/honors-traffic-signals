@@ -82,3 +82,5 @@ Increase training episodes; evaluate across many independent seeds and demand in
 - Watkins, C. J. C. H., & Dayan, P. (1992). [Q-learning](https://doi.org/10.1007/BF00992698). *Machine Learning* 8, 279–292.
 - López, P. A., et al. (2018). [Microscopic Traffic Simulation using SUMO](https://doi.org/10.1109/ITSC.2018.8569938). IEEE ITSC.
 - Eclipse SUMO: [TraCI traffic-light tutorial](https://sumo.dlr.de/docs/Tutorials/TraCI4Traffic_Lights.html), [traffic-light control](https://sumo.dlr.de/docs/Simulation/Traffic_Lights.html), [lane value retrieval](https://sumo.dlr.de/docs/TraCI/Lane_Value_Retrieval.html).
+
+**Initial real pilot:** see [measured results](results/pilot/README.md). Q-learning is not yet better than the queue-responsive controller; it also underperforms the fixed controller on time-varying demand.
